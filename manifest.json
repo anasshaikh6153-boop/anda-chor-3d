@@ -1,0 +1,14 @@
+{
+  "name": "Anda Chor 3D",
+  "short_name": "Anda Chor",
+  "description": "Janwaron se ande churane wala 3D game",
+  "start_url": ".",
+  "scope": ".",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#87ceeb",
+  "theme_color": "#2e7d32",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
