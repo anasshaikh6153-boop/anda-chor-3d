@@ -9,4 +9,4 @@ Janwaron se ande churane wala 3D phone game. 9 jagah (Field se Volcano tak), 26 
 
 Settings me Graphics **Auto** rakho, sabse smooth chalega.
 
-Version: v1.1 (smoothness fix)
+Version: v1.3 (graphics upgrade — normal mapping, AO, fresnel rim, caustics, volumetric fog)
